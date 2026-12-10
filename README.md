@@ -242,3 +242,17 @@ This knowledge base supports:
 - Operational efficiency assessments
 - KPI design
 - Risk assessments
+# Knowledge Pages
+
+## Systems
+
+- PCIS (pcis.md)
+- Excel Tracking (excel-tracking.md)
+
+## Future Pages
+
+- Paper Applications
+- Renewal Process
+- OCR Evaluation
+- Reporting & KPIs
+- Digital Transformation Projects
