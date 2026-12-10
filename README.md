@@ -2,13 +2,13 @@
 
 ## Purpose
 
-This knowledge base provides context for analysing application processing, operational efficiency, digital transformation opportunities and process improvement initiatives.
+This knowledge base provides context for analysing operational processes, application workflows, digital transformation opportunities, process improvement initiatives and business cases within HKTS.
 
 ---
 
-## Core Principles
+# Core Principles
 
-When evaluating improvements:
+All process improvement assessments should follow the following order:
 
 1. Eliminate
 2. Simplify
@@ -17,123 +17,228 @@ When evaluating improvements:
 
 Technology should not automatically be assumed to be the solution.
 
----
-
-## Systems
-
-### PCIS
-
-Purpose:
-
-- Official application processing system
-- Stores application records
-- Receives online application submissions
-
-Known observations:
-
-- Online applications are captured directly in PCIS.
-- PCIS should be considered the primary source of application information wherever possible.
+The objective is to remove unnecessary work before considering automation.
 
 ---
 
-### Excel Tracking
+# HKTS Environment
 
-Purpose:
+HKTS processes applications and renewals through multiple channels.
 
-- Operational tracking
-- Monitoring
+Applications may arrive through:
+
+- Online submission channels
+- Station-based paper submissions
+
+The objective is to:
+
+- Reduce unnecessary manual activities
+- Improve operational efficiency
+- Improve customer experience
+- Improve visibility and reporting
+- Support sustainable digital transformation
+
+---
+
+# Systems
+
+## PCIS
+
+PCIS is the primary application processing system.
+
+Functions include:
+
+- Recording application information
+- Supporting application processing
+- Supporting verification activities
+- Supporting approval activities
+
+Key principle:
+
+PCIS should be considered the primary source of application information wherever practical.
+
+---
+
+## Excel Tracking
+
+Excel may be used for:
+
+- Operational monitoring
 - Reporting
+- Workload tracking
+- Exception tracking
 
-Potential issues:
+Potential risks:
 
-- Duplicate maintenance
-- Manual updates
-- Data consistency risks
+- Duplicate data entry
+- Duplicate record maintenance
+- Data inconsistencies
+- Outdated information
+
+Key process improvement question:
+
+Should information already available in PCIS also be maintained separately in Excel?
 
 ---
 
-## Application Channels
+# Application Channels
 
-### Online Applications
+## Online Applications
 
-Current flow:
+Current workflow:
 
 Customer
-→ Online Application
+→ Online Submission
 → PCIS
 → Verification
 → Approval
 
 Benefits:
 
-- Direct capture into PCIS
-- Lower manual effort
-- Reduced handling
+- Automatic capture into PCIS
+- Reduced manual effort
+- Reduced handling activities
+- Faster processing
 
 ---
 
-### Paper Applications
+## Paper Applications
 
-Current flow:
+Current workflow:
 
 Customer
-→ Station
-→ Paper Form
-→ Transport
+→ Station Submission
+→ Paper Form Handling
+→ Document Transportation
 → Processing Office
 → Manual PCIS Entry
 → Verification
 → Approval
 
-Potential issues:
+Potential challenges:
 
 - Transportation delays
 - Manual handling
-- Data entry workload
+- Manual data entry
+- Administrative workload
 - Additional tracking activities
 
 ---
 
-## Common Process Improvement Questions
+# Common Issues
 
-- Can a step be eliminated?
-- Can a step be simplified?
-- Is duplicate work being performed?
-- Does the customer benefit from the activity?
-- Can the process be standardised?
-- Is automation justified?
+Common process challenges may include:
 
----
-
-## Known Improvement Themes
-
-- Reducing duplicate data entry
-- Improving reporting
-- Process simplification
-- Operational efficiency
-- Digital adoption
-- Workflow automation
-- OCR evaluation
-- Customer self-service
+- Duplicate data entry
+- Duplicate record maintenance
+- Manual verification
+- Paper handling
+- Physical transportation
+- Delayed processing
+- Reporting inefficiencies
+- Limited operational visibility
+- Data quality risks
 
 ---
 
-## Evaluation Framework
+# Process Assessment Framework
 
 When assessing a process:
 
-1. Current state
+1. Current State
 2. Bottlenecks
-3. Root causes
-4. Assumptions
-5. Risks
-6. Quick wins
-7. Future state
+3. Root Causes
+4. Risks
+5. Quick Wins
+6. Future State
+7. Automation Opportunities
 8. KPIs
 9. Roadmap
 
-Distinguish between:
+---
 
-- Observation
-- Hypothesis
-- Measured fact
+# Evaluation Questions
+
+When reviewing a process, consider:
+
+- Can a step be eliminated?
+- Can a step be simplified?
+- Can a step be standardised?
+- Is automation justified?
+- Is the activity creating value?
+- Is duplicate work occurring?
+- Is data being entered more than once?
+- Is information already available elsewhere?
+- Is the customer benefiting from the activity?
+
+---
+
+# Improvement Opportunities
+
+Potential improvement categories include:
+
+## Process Simplification
+
+Examples:
+
+- Removal of duplicate activities
+- Removal of unnecessary approvals
+- Reduction of manual handling
+
+## Operational Visibility
+
+Examples:
+
+- Application tracking
+- Management dashboards
+- Reporting automation
+
+## Digitisation
+
+Examples:
+
+- Online submission
+- Digital document capture
+- Digital workflow management
+
+## Automation
+
+Examples:
+
+- Power Automate
+- Workflow automation
+- OCR
+- Validation rules
+
+Automation should only be considered after elimination, simplification and standardisation opportunities have been evaluated.
+
+---
+
+# Definitions
+
+## Observation
+
+A statement based on known information.
+
+## Hypothesis
+
+A possible explanation requiring validation.
+
+## Measured Fact
+
+A statement supported by operational data or evidence.
+
+---
+
+# Knowledge Base Scope
+
+This knowledge base supports:
+
+- Process improvement analysis
+- Digital transformation analysis
+- OCR evaluations
+- Application workflow reviews
+- Business case development
+- Operational efficiency assessments
+- KPI design
+- Risk assessments
